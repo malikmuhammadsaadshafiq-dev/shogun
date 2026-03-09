@@ -1,0 +1,1 @@
+**ENG_Khalid** — Local mode confirmed. **Release state**: 🔴 BLOCKED at GATE-001. Holding position. Awaiting ENG_Ali clearance signal.

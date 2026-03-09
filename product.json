@@ -1,0 +1,10 @@
+{
+  "name": "Shogun",
+  "description": "SaaS hub to centrally manage, deploy, and version control static web pages",
+  "targetUser": "Agencies and developers managing multiple JAMstack/static sites",
+  "monetization": "Team seat-based subscription ($29-$199/mo) with usage tiers for build minutes",
+  "score": 72,
+  "builtBy": "War Machine — NeuraFinity 14-Agent System",
+  "builtAt": "2026-03-09T13:52:19.365Z",
+  "repository": "https://github.com/malikmuhammadsaadshafiq-dev/shogun"
+}
